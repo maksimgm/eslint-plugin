@@ -364,7 +364,8 @@ export const preferArraySome: Rule.RuleModule = {
     docs: {
       description:
         'Prefer Array.some() over Array.find() and Array.filter().length checks when checking for element existence',
-      recommended: true
+      recommended: true,
+      url: 'https://github.com/e18e/eslint-plugin/blob/main/docs/rules/prefer-array-some.md'
     },
     fixable: 'code',
     hasSuggestions: true,

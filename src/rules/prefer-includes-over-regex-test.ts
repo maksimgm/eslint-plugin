@@ -63,7 +63,8 @@ export const preferIncludesOverRegexTest: RuleModule = {
     type: 'suggestion',
     docs: {
       description:
-        'Prefer String.prototype.{includes,startsWith,endsWith} over equivalent regex.test() calls'
+        'Prefer String.prototype.{includes,startsWith,endsWith} over equivalent regex.test() calls',
+      url: 'https://github.com/e18e/eslint-plugin/blob/main/docs/rules/prefer-includes-over-regex-test.md'
     },
     fixable: 'code',
     schema: [],

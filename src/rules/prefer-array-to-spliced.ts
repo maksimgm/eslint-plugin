@@ -15,7 +15,8 @@ export const preferArrayToSpliced: TSESLint.RuleModule<MessageIds, []> = {
     type: 'suggestion',
     docs: {
       description:
-        'Prefer Array.prototype.toSpliced() over copying and splicing arrays'
+        'Prefer Array.prototype.toSpliced() over copying and splicing arrays',
+      url: 'https://github.com/e18e/eslint-plugin/blob/main/docs/rules/prefer-array-to-spliced.md'
     },
     fixable: 'code',
     schema: [],
