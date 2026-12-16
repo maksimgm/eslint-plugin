@@ -38,7 +38,9 @@ const removed = [...items].splice(0, 1);
 
 ## Types
 
-With type information, the rule skips values that aren't arrays, such as a `Set` copied with `[...set]`, because they don't have a `toSpliced()` method.
+With type information, the rule skips values that aren't arrays, such as a `Set` copied with `[...set]`.
+
+Typed arrays such as `Uint8Array` are still reported, but they don't have a `toSpliced()` method, so don't apply the fix to them.
 
 ## When not to use it
 
